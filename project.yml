@@ -1,0 +1,20 @@
+name: KamiCup
+options:
+  bundleIdPrefix: com.kamicup
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16"
+
+targets:
+  KamiCup:
+    type: application
+    platform: iOS
+    sources:
+      - KamiCup
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kamicup.app
+        SWIFT_VERSION: "5.9"
+        INFOPLIST_FILE: KamiCup/Resources/Info.plist
+        DEVELOPMENT_TEAM: S2U6ASRY4G
+    dependencies: []
